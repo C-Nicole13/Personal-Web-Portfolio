@@ -250,9 +250,9 @@ main {
 
 .about-top-row {
   display: flex;
-  justify-content: space-between;
+  justify-content: flex-start;
   align-items: flex-start;
-  gap: 3.5rem;
+  gap: 8%;
   flex-wrap: wrap;
 }
 
@@ -262,6 +262,7 @@ main {
   height: 410px;
   background-color: var(--frame-white);
   overflow: hidden;
+  flex-shrink: 0;
 }
 
 .self-portrait-frame img {
@@ -273,17 +274,24 @@ main {
 
 .about-bio {
   width: min(520px, 100%);
+  margin-left: auto;
   margin-right: 4%;
   font-size: 1.45rem;
   line-height: 1.55;
 }
 
-.indented-line {
-  text-indent: 2.2rem;
+.bio-hello {
+  padding-left: 2.4rem;
 }
 
-.bio-second-para {
-  margin-top: 2.2rem;
+.bio-intro {
+  padding-left: 1.4rem;
+  margin-top: 0.35rem;
+}
+
+.bio-details {
+  padding-left: 2.2rem;
+  margin-top: 2.4rem;
 }
 
 .contact-block {
@@ -329,8 +337,15 @@ main {
   }
 
   .about-bio {
+    margin-left: 0;
     margin-right: 0;
     font-size: 1.25rem;
+  }
+
+  .bio-hello,
+  .bio-intro,
+  .bio-details {
+    padding-left: 0;
   }
 
   .contact-block p {
