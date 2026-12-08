@@ -288,7 +288,8 @@ main {
 }
 
 .contact-block {
-  margin-top: 2rem;
+  padding-left: 2.2rem;
+  margin-top: 2.4rem;
 }
 
 .contact-block h2 {
@@ -337,7 +338,8 @@ main {
 
   .bio-hello,
   .bio-intro,
-  .bio-details {
+  .bio-details,
+  .contact-block {
     padding-left: 0;
   }
 
